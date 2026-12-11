@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "source_page": "https://database.lichess.org/",
+  "games_source": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst",
+  "puzzles_source": "https://database.lichess.org/lichess_db_puzzle.csv.zst",
+  "selection": "First eligible unique games in source order; broad excludes expert games.",
+  "split": "SHA256(seed:source-game-ID), 80/10/10; default seed 42",
+  "settings": {
+    "max_games": 50000,
+    "max_puzzles": 256,
+    "broad_limit": 512,
+    "expert_limit": 128,
+    "expert_elo": 2000
+  },
+  "files": {
+    "broad.jsonl": {
+      "rows": 512,
+      "sha256": "b3050cea57b85b4c082015b9b54158bb83ad781a016e38b8f95572ea7cbac053",
+      "splits": {
+        "train": 405,
+        "validation": 58,
+        "test": 49
+      }
+    },
+    "expert.jsonl": {
+      "rows": 128,
+      "sha256": "308c2f24e67fc67b1e7551c686140d822e59a17d611040c3c508d297861530bc",
+      "splits": {
+        "train": 100,
+        "validation": 12,
+        "test": 16
+      }
+    },
+    "puzzles.jsonl": {
+      "rows": 256,
+      "sha256": "2bf790f9c7a5e1013cedda6f708e06c02203b12ed871f9bad6936ebf10f667fb",
+      "splits": {
+        "train": 205,
+        "validation": 27,
+        "test": 24
+      }
+    }
+  }
+}

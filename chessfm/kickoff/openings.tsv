@@ -1,0 +1,11 @@
+split	line	moves_san
+train	italian	e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6
+train	queens-gambit	d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7
+train	french	e4 e6 d4 d5 e5 c5 c3 Nc6
+train	kings-indian	d4 Nf6 c4 g6 Nc3 Bg7 e4 d6
+train	sicilian	e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6
+train	english	c4 e5 Nc3 Nf6 g3 d5 cxd5 Nxd5
+validation	caro-kann	e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5
+validation	slav	d4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4
+test	scotch	e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5
+test	nimzo-indian	d4 Nf6 c4 e6 Nc3 Bb4 e3 O-O
