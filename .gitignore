@@ -60,3 +60,5 @@ cache/
 *.tar.gz
 *.tgz
 *.gz
+
+notebooks/
